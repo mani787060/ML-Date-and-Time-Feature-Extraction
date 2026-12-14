@@ -6,7 +6,7 @@
 [![Focus](https://img.shields.io/badge/Focus-Datetime%20Preprocessing-green)](https://pandas.pydata.org/docs/user_guide/timeseries.html)
 [![Dataset](https://img.shields.io/badge/Datasets-Orders%20%26%20Messages-lightgrey)](https://github.com/mani787060/ML-Date-and-Time-Feature-Extraction)
 
-## 📌 Project Overview
+## Project Overview
 
 Date and time information is commonly found in real-world datasets, including e-commerce transactions, customer activities, communication logs, and business operations.
 
@@ -20,7 +20,7 @@ The implementation uses sample datasets such as `orders.csv` and `messages.csv` 
 
 ---
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Understand how datetime information is represented in datasets.
 - Convert string-based timestamps into proper datetime objects.
@@ -32,7 +32,7 @@ The implementation uses sample datasets such as `orders.csv` and `messages.csv` 
 
 ---
 
-## 🧩 Why Date and Time Feature Extraction?
+## Why Date and Time Feature Extraction?
 
 Consider an e-commerce dataset containing an order timestamp:
 
@@ -64,7 +64,7 @@ The usefulness of each feature depends on the dataset and the prediction problem
 
 ---
 
-## ⚙️ Feature Engineering Workflow
+## Feature Engineering Workflow
 
 The project follows a structured datetime preprocessing workflow.
 
@@ -105,7 +105,7 @@ The project follows a structured datetime preprocessing workflow.
 
 ---
 
-## 🔬 Implementation Concepts
+## Implementation Concepts
 
 ### 1. Datetime Conversion
 
@@ -212,7 +212,7 @@ Depending on the application, missing timestamps can be removed, imputed using a
 
 ---
 
-## 📂 Datasets Used
+## Datasets Used
 
 This repository includes two sample datasets for exploring datetime feature extraction.
 
@@ -225,7 +225,7 @@ These datasets provide practical examples of how datetime information can be tra
 
 ---
 
-## 📊 Temporal Feature Reference
+## Temporal Feature Reference
 
 | Feature | Output Type | Typical Range | Purpose |
 |---|---|---|---|
@@ -242,7 +242,7 @@ These datasets provide practical examples of how datetime information can be tra
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -256,7 +256,7 @@ These datasets provide practical examples of how datetime information can be tra
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 ML-Date-and-Time-Feature-Extraction/
@@ -269,7 +269,7 @@ ML-Date-and-Time-Feature-Extraction/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone the Repository
 
@@ -297,7 +297,7 @@ Open `Date-And-Time.ipynb` and execute the cells to explore datetime conversion,
 
 ---
 
-## 💡 Key Learning Outcomes
+## Key Learning Outcomes
 
 After completing this project, you should understand:
 
@@ -310,7 +310,7 @@ After completing this project, you should understand:
 
 ---
 
-## 🔮 Possible Improvements
+## Possible Improvements
 
 The project can be extended through additional feature engineering techniques:
 
@@ -322,15 +322,3 @@ The project can be extended through additional feature engineering techniques:
 - Integration with Scikit-learn Pipelines for end-to-end preprocessing.
 
 These techniques can help capture more complex temporal patterns when supported by the dataset.
-
----
-
-## 👨‍💻 Author
-
-**Mani Ratan**
-
-B.Tech Computer Science and Engineering (AI & Data Science)
-
-- GitHub: [@mani787060](https://github.com/mani787060)
-- Kaggle: [@mani787060](https://www.kaggle.com/mani787060)
-- LinkedIn: [Mani Ratan](https://www.linkedin.com/in/mani-ratan-159963289/)
